@@ -11,6 +11,8 @@
   - `GSSSB_TA_PartB_Notes_and_MCQ.md` : Part-B ની નોટ્સ + 55 MCQ
   - `Study\Day01.md` : Day 1 નું પૂરું મટિરિયલ
   - `Study\00_KAM_NI_FILE.md` : આ ફાઇલ
+  - `Study\01_PSI_ane_Dod_Plan.md` : PSI + દોડ + સંયુક્ત ટાઇમટેબલ
+  - `Study\PSI_Day01.md` : PSI Day 1 (દોડ, ગણિત, Reasoning, બંધારણ, 20 MCQ)
 
 ## 2. પરીક્ષાની ટૂંકી માહિતી
 - પોસ્ટ: Technical Assistant, વર્ગ-3, જાહેરાત ક્રમાંક 456/202627, કુલ 25 જગ્યા.
@@ -21,12 +23,24 @@
   - Part-A અને Part-B બંનેમાં અલગ-અલગ ઓછામાં ઓછા 40% જરૂરી.
 - પરીક્ષા તારીખ હજી જાહેર નથી. gsssb.gujarat.gov.in જોતા રહો.
 
+## 2.1 બીજી પરીક્ષા: PSI (GPRB/202627/4)
+- વિદ્યાર્થીએ PSI નું ફોર્મ પણ ભર્યું છે (અરજી 16/12/2026 સુધી હતી). તારીખો હજી જાહેર નથી.
+- PSI માં **દોડ (5 કિમી, 25 મિનિટ)** + ઊંચાઈ/છાતી (qualifying) અને પછી Paper-1 (200 MCQ) + Paper-2 (વર્ણનાત્મક).
+- રોજ ફક્ત **2 કલાક** સમય. સંપૂર્ણ સંયુક્ત પ્લાન: `Study\01_PSI_ane_Dod_Plan.md`.
+- Part-A (ગણિત/તર્ક/DI), બંધારણ, Current Affairs બંને પરીક્ષામાં સરખા. Day ફાઇલો 2 કલાકમાં પતે તેવી બનાવવી.
+- PSI ની માહિતી જૂની જાહેરાત પર આધારિત છે, નવી સૂચના ચકાસવાની બાકી.
+- વિદ્યાર્થી ઓફિસ કરે છે (સવારે 8:30, ઘરે સાંજે 7:00), શિયાળામાં આળસ આવે છે. હાલનો પ્લાન: દોડ પહેલી (જાન્યુ 2027 ત્રીજા અઠવાડિયે PET સંભવિત), ત્યાં સુધી અભ્યાસ ફક્ત ગણિત/Reasoning/બંધારણ. આળસના નિયમો અને ચેક-ઇન પદ્ધતિ `Study\01_PSI_ane_Dod_Plan.md` વિભાગ 0 માં. વિદ્યાર્થી "ક્વિઝ આપ", "નાનો દિવસ" કે રાતનું ચેક-ઇન લખે તો તે પ્રમાણે કરવું.
+- `Study\PSI_Day01.md` તૈયાર.
+- **નક્કી થયેલો સંયુક્ત પ્લાન:** `Mix_Plan\00_Mix_Plan.md`. તબક્કો 1 = દોડ + TA Technical + Part-A. PET પાસ પછી તબક્કો 2 = TA + PSI. દોડ નાપાસ તો તબક્કો 3 = ફક્ત TA. હવે Day ફાઇલો આ ચક્ર પ્રમાણે (Part-A 25 મિ + Technical 40 મિ + MCQ 10 મિ) બનાવવી. "PSI Day 1 done" લખે ત્યારે PSI Day 2 બનાવવો, દોડનો સમય અને MCQ સ્કોર પૂછવા.
+
 ## 3. અરજી ચેકલિસ્ટ (તમે ભરીને રાખો)
 - [ ] OJAS પર અરજી કન્ફર્મ કરી (છેલ્લી તારીખ 30/12/2026)
 - [ ] ફી ભરી અને રસીદ સાચવી (છેલ્લી તારીખ 02/01/2027)
 - [ ] Application number, Confirmation number, પ્રિન્ટ સાચવી
 
 ## 4. તૈયારીનો પ્લાન (30 દિવસ)
+> **હાલનો પ્લાન: `Mix_Plan\02_30_Divas_Plan.md` (28/12/2026 થી 26/01/2027).** વિદ્યાર્થીને એક મહિનામાં તૈયારી પૂરી કરવી છે. દરેક Day ફાઇલ (`Mix_Plan\DayNN.md`) તે કોષ્ટકના ટોપિક અને સમય પ્રમાણે, `Mix_Plan\Day01.md` ની રચનામાં બનાવવી. નીચેના Phase જૂના છે.
+
 - Phase 1 (દિવસ 1-8): Part-A પાયો (ગણિત, તર્ક) + પરિચિત Part-B (Programming/DS, SE, Web/API, DBMS, Licenses).
 - Phase 2 (દિવસ 9-17): નવા Part-B વિષયો (Networks, Cyber, Data Centre/Cloud, Analytics) + બાકીનું ગણિત + DI.
 - Phase 3 (દિવસ 18-23): e-Gov, Gujarat/Central initiatives, Emerging Tech, ICT trends + બંધારણ, Current Affairs, Comprehension.
@@ -39,7 +53,8 @@
 | દિવસ | સ્થિતિ | નોંધ |
 |---|---|---|
 | Day 1 | ચાલુ | `Study\Day01.md` બન્યું. ગણિત (સંખ્યા પદ્ધતિ, Divisibility, LCM-HCF, ટકાવારી), Reasoning (Coding-Decoding, Blood Relation), Programming/DS, 50 MCQ, Comprehension. |
-| Day 2 | બાકી | Day 1 પતે પછી બનાવવાનું |
+| **Mix Plan Day 1** | ચાલુ (28/12/2026) | **હવે આ જ અનુસરવું:** `Mix_Plan\Day01.md` (75 મિનિટ). Divisibility, Prime factorization, Programming નો પાયો, 10 MCQ. જૂની `Study\Day01.md` હવે ફક્ત સંદર્ભ/વધારાની પ્રેક્ટિસ માટે. |
+| Mix Plan Day 2 | બાકી | Day 1 પતે પછી `Mix_Plan\Day02.md` બનાવવાનું: Coding-Decoding, Blood Relation + DBMS-1 |
 
 **Day 1 માં ચાલેલું / ચર્ચેલું:**
 - Divisibility rules (7 ની ટ્રિક સાથે) સમજાવ્યા.
